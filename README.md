@@ -1,4 +1,4 @@
-# Project6 — Simple CLI Calculator in C
+# Project6 — Simple Calculator in C
 
 A beginner-friendly, menu-driven calculator written in C that performs the five basic arithmetic operations from the terminal.
 
